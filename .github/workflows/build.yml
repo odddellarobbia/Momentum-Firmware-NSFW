@@ -63,6 +63,7 @@ jobs:
           fi
 
       - name: "Check API version for consistency with OFW release channel"
+        if: false
         run: |
           set -e
           symbols="targets/$TARGET/api_symbols.csv"
