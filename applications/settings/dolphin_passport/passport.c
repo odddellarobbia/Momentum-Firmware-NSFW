@@ -40,13 +40,13 @@ static void render_callback(Canvas* canvas, void* _ctx) {
 
     if(stats->butthurt <= 4) {
         portrait = &I_passport_happy_46x49;
-        mood_str = "Mood: Happy";
+        mood_str = "Status: Wet";
     } else if(stats->butthurt <= 9) {
         portrait = &I_passport_okay_46x49;
-        mood_str = "Mood: Okay";
+        mood_str = "Status: Horny";
     } else {
         portrait = &I_passport_bad_46x49;
-        mood_str = "Mood: Angry";
+        mood_str = "Status: Desperate";
     }
 
     uint32_t xp_progress = 0;
